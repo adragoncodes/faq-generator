@@ -1,0 +1,11 @@
+{
+  "name": "ai-faq-generator",
+  "version": "1.0.0",
+  "description": "AI Overview FAQ Generator — upload a CSV, generate FAQ + schema",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
